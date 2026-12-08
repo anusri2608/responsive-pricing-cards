@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #fce7f3);
+    min-height: 100vh;
+    padding: 60px 20px;
+}
+
+.pricing-section {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    color: #312e81;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.billing-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 45px;
+}
+
+.billing-toggle button {
+    padding: 11px 22px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: #475569;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.billing-toggle button.active {
+    background: #6366f1;
+    color: white;
+}
+
+.save-text {
+    color: #16a34a;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.pricing-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: center;
+}
+
+.card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    position: relative;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.15);
+}
+
+.card h2 {
+    color: #312e81;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.card h3 {
+    font-size: 36px;
+    color: #4f46e5;
+    margin-top: 25px;
+}
+
+.unit {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.choose-btn {
+    width: 100%;
+    padding: 13px;
+    background: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.choose-btn:hover {
+    background: #4338ca;
+}
+
+.card ul {
+    list-style: none;
+    text-align: left;
+}
+
+.card li {
+    padding: 10px 0;
+    color: #475569;
+    font-size: 14px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.popular {
+    border: 3px solid #6366f1;
+    transform: scale(1.04);
+}
+
+.popular:hover {
+    transform: scale(1.04) translateY(-6px);
+}
+
+.badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #6366f1;
+    color: white;
+    padding: 7px 18px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+button:focus-visible {
+    outline: 3px solid #312e81;
+    outline-offset: 3px;
+}
+
+@media (max-width: 800px) {
+    .pricing-container {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+        margin: auto;
+    }
+
+    .popular {
+        order: -1;
+        transform: none;
+    }
+
+    .popular:hover {
+        transform: translateY(-6px);
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+
+    .card:hover,
+    .popular:hover {
+        transform: none;
+    }
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pricing Plans</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="pricing-section">
+
+        <h1>Choose Your Perfect Plan</h1>
+
+        <p class="subtitle">
+            Simple pricing. Powerful features. Start your journey today!
+        </p>
+
+        <!-- Billing Toggle -->
+
+        <div class="billing-toggle">
+
+            <button id="monthly" class="active"
+                aria-pressed="true">
+                Monthly
+            </button>
+
+            <button id="yearly"
+                aria-pressed="false">
+                Yearly
+            </button>
+
+            <span class="save-text">Save 20%</span>
+
+        </div>
+
+        <!-- Pricing Cards -->
+
+        <div class="pricing-container">
+
+            <!-- Starter Plan -->
+
+            <article class="card">
+
+                <h2>Starter</h2>
+
+                <p class="description">
+                    Perfect for beginners
+                </p>
+
+                <h3>
+                    ₹<span class="price"
+                    data-monthly="199"
+                    data-yearly="1910">199</span>
+                </h3>
+
+                <p class="unit">per month</p>
+
+                <button class="choose-btn">
+                    Get Started
+                </button>
+
+                <ul>
+                    <li>✓ Basic Features</li>
+                    <li>✓ 5 Projects</li>
+                    <li>✓ Email Support</li>
+                    <li>✓ Basic Dashboard</li>
+                    <li>✓ Limited Storage</li>
+                </ul>
+
+            </article>
+
+
+            <!-- Pro Plan -->
+
+            <article class="card popular">
+
+                <div class="badge">MOST POPULAR</div>
+
+                <h2>Pro</h2>
+
+                <p class="description">
+                    Best for growing users
+                </p>
+
+                <h3>
+                    ₹<span class="price"
+                    data-monthly="499"
+                    data-yearly="4790">499</span>
+                </h3>
+
+                <p class="unit">per month</p>
+
+                <button class="choose-btn">
+                    Get Started
+                </button>
+
+                <ul>
+                    <li>✓ All Starter Features</li>
+                    <li>✓ Unlimited Projects</li>
+                    <li>✓ Priority Support</li>
+                    <li>✓ Advanced Dashboard</li>
+                    <li>✓ Extra Storage</li>
+                </ul>
+
+            </article>
+
+
+            <!-- Team Plan -->
+
+            <article class="card">
+
+                <h2>Team</h2>
+
+                <p class="description">
+                    Perfect for teams
+                </p>
+
+                <h3>
+                    ₹<span class="price"
+                    data-monthly="999"
+                    data-yearly="9590">999</span>
+                </h3>
+
+                <p class="unit">per month</p>
+
+                <button class="choose-btn">
+                    Get Started
+                </button>
+
+                <ul>
+                    <li>✓ All Pro Features</li>
+                    <li>✓ Team Collaboration</li>
+                    <li>✓ Dedicated Support</li>
+                    <li>✓ Team Dashboard</li>
+                    <li>✓ Advanced Security</li>
+                </ul>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
